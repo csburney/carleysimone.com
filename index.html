@@ -4610,6 +4610,67 @@ body.opB #thesis .crb{left:0!important;right:0!important;bottom:0!important;tran
  document.querySelectorAll('.f2c [data-portal]').forEach(function(b){b.textContent='Friends of the Studio';b.removeAttribute('data-portal');b.setAttribute('data-wrap','')});
 })();
 </script>
+<style id="lcN">
+/* Meet: one format, chapter tabs, FIXTRS moved out */
+#meetp .mabx{display:none!important}
+body.mbal .mt5 #mc0:not(.zz) .mmore>.story,body.mbal .mt5 #mc0:not(.zz) .mmore>.st2,body.mbal .mt5 #mc0:not(.zz) .mmore>.mpull,#mc0 .story,#mc0 .st2,#mc0 .mpull{display:none!important}
+body.mbal .mt5 #mc0 .mmore>.mlede,body.mbal .mt5 #mc0 .mmore>.zlg,body.mbal .mt5 #mc1 .mmore>.zf{display:block!important}
+body.mbal .mt5 #mc0 .mmore>.mside{display:none!important}
+#mc0.open .mmore>.mside{display:block!important}
+#mc4>*:not(.zw4){display:none!important}
+.mtabs{position:sticky;top:0;z-index:6;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px 14px;padding:10px 16px;background:rgba(18,12,20,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.mtabs::-webkit-scrollbar{display:none}
+.mtabs button{flex:none;display:flex;gap:6px;align-items:baseline;padding:8px 12px;border:0;border-radius:999px;background:rgba(244,238,228,.08);color:#f4eee4;font:700 13px var(--body);cursor:pointer;white-space:nowrap}
+.mtabs button small{font:500 10px var(--mono);color:var(--hot)}
+.mtabs button.on{background:#f4eee4;color:#120c14}
+.zlg{margin:14px 0 0;font:600 clamp(17px,4.6vw,22px)/1.45 var(--body)}
+.zlg button{display:inline;padding:0 .15em;border:0;border-bottom:2px solid var(--hot);background:none;color:inherit;font:inherit;cursor:pointer}
+.zlg button i{font-style:normal;color:var(--hot);font-size:.8em;margin-left:.15em}
+.zlg b{color:var(--hot)}
+.zw4 p.mk{margin-bottom:14px}
+.zw4 .zto{margin:0 0 18px;padding:16px 18px;border-radius:18px;background:rgba(18,12,20,.06)}
+.zw4 .zto b{display:block;margin-bottom:6px;font:500 10px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--hot)}
+.zw4 .zto span{font:700 clamp(17px,4.6vw,22px)/1.35 var(--body)}
+/* FIXTRS inside Know Pie in the Sky */
+.ogw.kp .zfx{margin:22px 0 8px}
+.ogw.kp .zfx .fxd{list-style:none;margin:10px 0 0;padding:0}
+.ogw.kp .zfx .fxd li{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid rgba(27,26,23,.14);color:#1b1a17}
+.ogw.kp .zfx .fxd b{font-family:var(--disp);font-weight:800;font-size:20px;color:var(--hot)}
+.ogw.kp .zfx .fxd span{font:600 14px/1.35 var(--body)}
+</style>
+<script>
+(function(){var $=function(q){return document.querySelector(q)},$$=function(q){return [].slice.call(document.querySelectorAll(q))};
+ document.body.classList.add('mbal');
+ var CH=['No job title fits','What it is','Who I learned from','Where the originals came from','Who this is for','What’s next'];
+ /* 01 */
+ var ml=$('#mc0 .mlede');if(ml){ml.innerHTML='I&rsquo;m Carley Simone, a Philadelphia-based social entrepreneur. For ten years I&rsquo;ve worked across industries, mostly hired as a consultant. No title could hold all of it, so I built one: <b>Social Impact Production Studio</b>.';
+  if(!$('.zlg'))ml.insertAdjacentHTML('afterend','<p class="zlg">This site is my attempt to <button type="button" id="zlgb">showcase a portfolio<i aria-hidden="true">&#9662;</i></button>&nbsp;but mostly, to curate <b>a piece of my legacy.</b></p>')}
+ var LG=['showcase a portfolio','declare a manifesto','open a storefront','keep a calendar'],li=0;
+ document.addEventListener('click',function(e){var b=e.target.closest('#zlgb');if(!b)return;li=(li+1)%LG.length;b.firstChild.textContent=LG[li]});
+ /* 02 */
+ var k1=$('#mc1 .mk');if(k1)k1.textContent='What it is';
+ var t1=$('#mc1 .mtxt:not(.sm):not(.zf)');if(t1)t1.textContent='Social impact work, produced the way a studio produces anything.';
+ /* 03 */
+ var t2=$('#mc2 .mtxt');if(t2)t2.textContent='Quote me on this: most of my access, and most of my profit, came through people. I have quite the history.';
+ /* 04 */
+ var t3=$('#mc3 .mtxt');if(t3)t3.textContent='Every idea worth pursuing comes from deeply rooted needs, wants and concerns. Mine started as critiques I couldn’t shake.';
+ /* 05: who this is for (FIXTRS moves to Know Pie in the Sky) */
+ var m4=$('#mc4');if(m4&&!$('#mc4 .zw4')){var fx=m4.querySelector('.fxd');window.__fxd=fx?fx.outerHTML:'';
+  m4.insertAdjacentHTML('beforeend','<div class="zw4"><p class="mk">Who this is for</p><div class="zto"><b>To family and friends</b><span>There are easter eggs here only you&rsquo;ll catch.</span></div><div class="zto"><b>To collaborators and patrons</b><span>Explore every facet. Then tell me which one you want in on.</span></div></div>')}
+ /* 06 */
+ var t5=$('#mc5 .mtxt');if(t5)t5.textContent='Still building, and I’d rather not do it alone.';
+ /* chapter tabs at the top of Meet, same names as the homepage index */
+ var mp=$('#meetp'),kk=mp&&mp.querySelector('.kk');
+ if(kk&&!$('.mtabs')){kk.insertAdjacentHTML('afterend','<nav class="mtabs" aria-label="Chapters">'+CH.map(function(c,i){return '<button type="button" data-mt="'+i+'"><small>0'+(i+1)+'</small>'+c+'</button>'}).join('')+'</nav>')}
+ function goC(n){var c=$('#mc'+n);if(mp&&c)mp.scrollTo({top:c.getBoundingClientRect().top-mp.getBoundingClientRect().top+mp.scrollTop-64,behavior:'smooth'})}
+ document.addEventListener('click',function(e){var b=e.target.closest('[data-mt]');if(b)goC(+b.dataset.mt)});
+ if(mp)mp.addEventListener('scroll',function(){var on=0;for(var i=0;i<6;i++){var c=$('#mc'+i);if(c&&c.getBoundingClientRect().top<innerHeight*.4)on=i}$$('.mtabs button').forEach(function(b,i){b.classList.toggle('on',i===on)})},{passive:true});
+ /* homepage index uses the same names */
+ $$('.odx [data-mch]').forEach(function(b,i){var sm=b.querySelector('small');b.innerHTML='';if(sm)b.appendChild(sm);b.insertAdjacentText('beforeend',CH[i])});
+ /* FIXTRS lives in Know Pie in the Sky now */
+ new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType===1&&n.classList.contains('ogw')&&/Know Pie/.test(n.getAttribute('aria-label')||'')){setTimeout(function(){var b=n.querySelector('.obd');if(b&&!b.querySelector('.zfx')&&window.__fxd){var opx=b.querySelector('.opx');var h='<div class="zfx"><p class="ovh">How ideas get made: FIXTRS</p>'+window.__fxd+'</div>';if(opx)opx.insertAdjacentHTML('beforebegin',h);else b.insertAdjacentHTML('beforeend',h)}},30)}})})}).observe(document.body,{childList:true});
+})();
+</script>
 <style id="lcL">
 /* live-safe: no review toggles, no mock prices, no mock dates */
 .optg,#optb,#opp,.otg,.etg,.abx2{display:none!important}
