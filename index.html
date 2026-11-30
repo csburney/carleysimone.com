@@ -2201,6 +2201,7 @@ function act(id){if(EXTRA[id])return EXTRA[id];if(id.indexOf('buy:')===0){var P=
 var L=[];try{L=JSON.parse(localStorage.getItem('cs-list')||'[]').filter(function(id){try{return !!act(id).l}catch(e){return false}})}catch(e){}
 function save(){try{localStorage.setItem('cs-list',JSON.stringify(L))}catch(e){}}
 function has(id){return L.indexOf(id)>-1}
+window.csL=function(){return L};window.csAct=function(id){return act(id)};window.csTog=function(id){toggle(id)};
 function toggle(id){var i=L.indexOf(id);if(i>-1)L.splice(i,1);else L.push(id);save();sync(i<0);if(i<0&&document.body.classList.contains('o11'))saved()}
 var svT=null;function saved(){var t=document.getElementById('svd');if(!t)return;t.firstChild.innerHTML=BULB;t.classList.add('on');clearTimeout(svT);svT=setTimeout(function(){t.classList.remove('on')},1800)}
 var MODE={attend:'Attend',host:'Book',get:'Reserve',follow:'Learn more',build:'Partner',fund:'Support',x:'Bring an idea'};
@@ -3994,6 +3995,173 @@ body.opB #thesis .lyB{display:block}
  function gp(){document.querySelectorAll('#wbody .vtx h4,#wbody .mcv h3').forEach(function(h){var t=G[h.textContent.trim()];if(t&&!(h.nextElementSibling&&h.nextElementSibling.classList.contains('gp')))h.insertAdjacentHTML('afterend','<p class="gp">'+t+'</p>')});
   document.querySelectorAll('#orl .opo').forEach(function(o){var nm=o.querySelector('.on1'),d=o.querySelector('.on2');if(nm&&d&&O[nm.textContent.trim()]&&!d.classList.contains('gp2')){d.textContent=O[nm.textContent.trim()];d.classList.add('gp2')}})}
  var wb=$('#wbody');if(wb)new MutationObserver(gp).observe(wb,{childList:true,subtree:true});gp();setTimeout(gp,800);
+})();
+</script>
+<style id="lcW">
+/* ===== spine copy ===== */
+.sk:not(.sk2),.sk3{display:none!important}
+.dkk{margin:0 0 14px;display:grid;gap:6px}
+.dkk .d1{margin:0;padding-left:12px;border-left:2px solid var(--hot);font:600 14px/1.4 var(--body);color:rgba(18,12,20,.68);max-width:34ch}
+.dkk .d2{margin:0;font-family:var(--disp);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;letter-spacing:-.01em;line-height:.9;font-size:clamp(22px,6vw,34px);color:var(--hot)}
+.wqpre{margin:14px 0 0;font:600 13px/1.4 var(--body);color:rgba(18,12,20,.6);text-align:center}
+.wqpre b{color:var(--ink)}
+#orig .ohd .osub{max-width:34ch;line-height:1.4;margin-top:8px}
+#orig .oas{margin:10px 0 4px;font:500 11px/1.5 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--hot);opacity:.9}
+.o2turn.o2t2{display:block!important;font-size:clamp(15px,4vw,22px)!important}
+.o2turn.o2t2 span{color:var(--hot)}
+#ode .ods{margin:-6px 0 18px;font:600 clamp(16px,4.4vw,22px)/1.35 var(--body);opacity:.7}
+.wwsub b{color:var(--hot);font-weight:inherit}
+.clf,.wclub form{display:none!important}
+#clm-e,[data-claim]{display:none!important}
+#wrp .zwkb{white-space:nowrap}
+@media(min-width:900px){.dkk .d1{max-width:none}}
+@media(max-width:600px){#wrp .zwtop small{display:none}}
+.dkk .d2{font-size:clamp(19px,5.1vw,32px)!important}
+.wclub .wgo{margin-top:14px;display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 8px 0 20px;border:0;border-radius:999px;background:var(--hot);color:#fff;font:800 15px var(--body);cursor:pointer}
+.wclub .wgo i{font-style:normal;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.25)}
+/* ===== the wrap-up ===== */
+#wrp{position:fixed;inset:0;z-index:200;background:#efe9df;color:var(--ink);overflow-y:auto;-webkit-overflow-scrolling:touch;opacity:0;pointer-events:none;transform:translateY(18px);transition:opacity .4s ease,transform .5s cubic-bezier(.2,.7,.2,1)}
+#wrp.on{opacity:1;pointer-events:auto;transform:none}
+#wrp .zwi{max-width:620px;margin:0 auto;padding:18px 18px calc(40px + env(safe-area-inset-bottom,0px))}
+#wrp .zwtop{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:2;padding:10px 0;background:#efe9df}
+#wrp .zwkb{height:40px;padding:0 16px;border:0;border-radius:999px;background:var(--ink);color:var(--paper);font:700 14px var(--body);cursor:pointer}
+#wrp .zwtop small{font:500 10px var(--mono);letter-spacing:.2em;text-transform:uppercase;opacity:.6}
+#wrp .zwk{margin:22px 0 8px;font:500 11px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--hot)}
+#wrp h2{margin:0 0 18px;font-family:var(--disp);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;letter-spacing:-.02em;line-height:.86;font-size:clamp(46px,13vw,84px)}
+#wrp h2 span{color:var(--hot)}
+.zwb{position:relative;background:#fbf7f0;border-radius:22px;padding:8px 18px 0;box-shadow:0 1px 0 rgba(18,12,20,.06),0 18px 34px -24px rgba(18,12,20,.45)}
+.zwb ul{list-style:none;margin:0;padding:0}
+.zwb li{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px dashed rgba(18,12,20,.18)}
+.zwb li:last-child{border-bottom:0}
+.zwb .zvb{font:500 10px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--hot);min-width:58px}
+.zwb .zlb{font:700 15px/1.3 var(--body)}
+.zwb .zlb small{display:block;margin-top:2px;font:600 12px var(--body);opacity:.55}
+.zwb .zrm{width:30px;height:30px;border:0;border-radius:50%;background:rgba(18,12,20,.06);color:inherit;font-size:16px;cursor:pointer}
+.zwb .zstub{margin:0 -18px;padding:12px 18px 14px;border-top:2px dashed rgba(18,12,20,.2);display:flex;justify-content:space-between;font:500 10px var(--mono);letter-spacing:.18em;text-transform:uppercase;opacity:.65}
+.zwb .znone{padding:18px 0 20px;font:600 15px/1.45 var(--body);opacity:.75}
+.zwb .znone button{margin:10px 8px 0 0;height:38px;padding:0 14px;border:0;border-radius:999px;background:var(--ink);color:var(--paper);font:700 13px var(--body);cursor:pointer}
+.zwsend{margin-top:26px}
+.zwsend label{display:block;margin:0 0 6px;font:500 10px var(--mono);letter-spacing:.2em;text-transform:uppercase;opacity:.6}
+.zwsend input,.zwsend textarea{width:100%;box-sizing:border-box;margin:0 0 14px;padding:14px 16px;border:1.5px solid rgba(18,12,20,.14);border-radius:16px;background:#fbf7f0;color:var(--ink);font:600 16px/1.4 var(--body)}
+.zwsend textarea{min-height:92px;resize:vertical}
+.zwsend .zhint{margin:-8px 0 14px;font:600 12px/1.4 var(--body);opacity:.55}
+.zwm{margin-top:10px;border-radius:22px;background:var(--ink);color:var(--paper);padding:22px 20px 20px;position:relative;overflow:hidden}
+.zwm .zmk{margin:0 0 10px;font:500 10px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--hot)}
+.zwm b.zmt{display:block;font-family:var(--disp);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;line-height:.88;font-size:clamp(30px,8.6vw,48px)}
+.zwm p{margin:10px 0 0;font:600 14px/1.45 var(--body);opacity:.75;max-width:36ch}
+.zwm .zpts{position:absolute;right:18px;top:18px;text-align:right}
+.zwm .zpts b{display:block;font-family:var(--disp);font-weight:800;font-size:44px;line-height:.9;color:var(--hot)}
+.zwm .zpts small{font:500 9px var(--mono);letter-spacing:.2em;text-transform:uppercase;opacity:.6}
+.zwm ul{list-style:none;margin:14px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.zwm li{padding:6px 10px;border-radius:999px;background:rgba(244,238,228,.1);font:600 12px var(--body)}
+.zwgo2{margin-top:18px;width:100%;height:56px;border:0;border-radius:999px;background:var(--hot);color:#fff;font:800 16px var(--body);cursor:pointer}
+.zwfine{margin:10px 0 0;text-align:center;font:600 12px/1.4 var(--body);opacity:.55}
+.zwdone{display:none;margin-top:18px;padding:18px;border-radius:18px;background:#fbf7f0;font:700 15px/1.45 var(--body)}
+#wrp.sent .zwdone{display:block}
+@media(min-width:900px){#wrp .zwi{padding-top:28px}}
+</style>
+<script>
+(function(){var $=function(q){return document.querySelector(q)},$$=function(q){return [].slice.call(document.querySelectorAll(q))};
+ /* ---- spine copy ---- */
+ var sg=$('.lyB .sg');if(sg)sg.innerHTML='<b>A social impact studio, with production value.</b><small>Founded by Carley Simone · Philadelphia</small>';
+ var h=$('.wq .wqh');if(h&&!$('.dkk'))h.insertAdjacentHTML('beforebegin','<div class="dkk"><p class="d1">Every idea here started as a critique of how we live.</p><p class="d2">These are the three ways we push back.</p></div>');
+ var g=$('.wq .wqg');if(g&&!$('.wqpre'))g.insertAdjacentHTML('afterend','<p class="wqpre">Tap <b>+</b> on anything you like. It all waits for you at the end.</p>');
+ function origCopy(){var os=$('#orig .osub');if(os){os.textContent='Some critiques needed more than one product, event or episode. They became their own worlds.';if(!$('#orig .oas'))os.insertAdjacentHTML('afterend','<p class="oas">Full disclosure: I built every one of these for myself first.</p>')}}
+ origCopy();setTimeout(origCopy,300);
+ var t=$('.o2turn');if(t){t.classList.add('o2t2');t.innerHTML='That&rsquo;s the job. <span>Personally and professionally.</span>'}else{var s2=$('.o2s');s2&&s2.insertAdjacentHTML('beforeend','<p class="o2turn o2t2">That&rsquo;s the job. <span>Personally and professionally.</span></p>')}
+ function cl(){var b=$('.sk2');if(b)b.innerHTML='I&rsquo;ve pushed ideas for'}cl();setTimeout(cl,300);
+ var oh=$('#ode-h');if(oh&&!$('#ode .ods'))oh.insertAdjacentHTML('afterend','<p class="ods">The critic behind the critiques.</p>');
+ var ww=$('.wwsub');if(ww)ww.innerHTML='Got a critique of your own? <b>Bring as much or as little as you want.</b>';
+ var oc=$('.wclub .ocl');if(oc){oc.textContent='Everything you save here counts toward a no-fee membership. It all comes together at the end.';var f=$('.wclub .clf');if(f&&!$('.wclub .wgo'))f.insertAdjacentHTML('afterend','<button type="button" class="wgo" data-wrap="m">See what you&rsquo;ve earned <i aria-hidden="true">&rarr;</i></button>')}
+ var fc=$('.f2co');if(fc)fc.innerHTML='Your collection is waiting. <i aria-hidden="true">&rarr;</i>';
+ var sv=$('#svd');if(sv&&sv.lastChild)sv.lastChild.textContent='Saved. It’ll be waiting for you at the end.';
+ /* ---- menu: one collection entry, membership instead of a second checkout ---- */
+ var mc=$('.m2co');if(mc){mc.removeAttribute('data-open-list');mc.setAttribute('data-wrap','m');mc.innerHTML='Membership'}
+ /* ---- points: earned by moving through the site ---- */
+ var SEEN={};try{SEEN=JSON.parse(localStorage.getItem('cs-seen')||'{}')}catch(e){}
+ function keep(){try{localStorage.setItem('cs-seen',JSON.stringify(SEEN))}catch(e){}}
+ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!SEEN[e.target.id]){SEEN[e.target.id]=1;keep()}})},{threshold:.35});['worlds','orig','op2','clients','ode','wwcs'].forEach(function(id){var el=document.getElementById(id);el&&io.observe(el)})}
+ document.addEventListener('click',function(e){var c=e.target.closest('.wqc,.opo,[data-oi]');if(c){SEEN['o:'+(c.dataset.k||c.dataset.oi)]=1;keep()}});
+ var L={get length(){return csL().length},map:function(f){return csL().map(f)}};var act=function(id){return csAct(id)},toggle=function(id){csTog(id)};
+ function pts(){var n=0;for(var k in SEEN)n+=5;return n+L.length*10}
+ /* ---- the wrap-up ---- */
+ var VB={get:'Save',attend:'RSVP',host:'Book',follow:'Follow',apply:'Apply',fund:'Fund',build:'Build',x:'Idea'};
+ document.body.insertAdjacentHTML('beforeend','<div id="wrp" role="dialog" aria-modal="true" aria-labelledby="wrp-h" tabindex="-1"><div class="zwi"><div class="zwtop"><button type="button" class="zwkb">&larr; Keep browsing</button><small>Social Impact Production Studio</small></div><p class="zwk">Before you go</p><h2 id="wrp-h"></h2><div class="zwb" id="wbx"></div><div class="zwsend"><p class="zwk" style="margin-top:28px">We&rsquo;ll send it to you</p><label for="wr-e">Your email</label><input type="email" id="wr-e" placeholder="you@email.com" autocomplete="email"><label for="wr-n">Send us something too (optional)</label><textarea id="wr-n" placeholder="A critique, an idea, a hello."></textarea><p class="zhint">As much or as little as you want.</p></div><div class="zwm" id="wrpM"><div class="zpts"><b id="wr-p">0</b><small>points</small></div><p class="zmk">No fee</p><b class="zmt">You&rsquo;re already<br>a member.</b><p>You&rsquo;ve been earning since you got here: every section you read and every piece you saved. Points go toward first dibs, early dates and studio-only drops.</p><ul><li>First dibs on drops</li><li>Early dates</li><li>Behind the scenes</li></ul></div><button type="button" class="zwgo2" id="wr-go">Send it, and keep my membership</button><p class="zwfine">Opens an email draft. Nothing is charged.</p><div class="zwdone">Done. Your collection and your membership are on their way. Keep browsing as long as you like.</div></div></div>');
+ var W=$('#wrp');
+ function lab(id){var a=act(id),l=a.l||'';l=l.replace(/\s*\(\$[^)]*\)/,'').replace(/^(Save|RSVP:|Book|Follow the development of|Apply as)\s*/,'');return {v:VB[a.t]||'Save',l:l.charAt(0).toUpperCase()+l.slice(1),p:a.p}}
+ function draw(){var n=L.length;$('#wrp-h').innerHTML=n?'Everything you<br><span>picked up.</span>':'Nothing picked<br><span>up yet.</span>';
+  $('#wbx').innerHTML=n?'<ul>'+L.map(function(id){var o=lab(id);return '<li><span class="zvb">'+o.v+'</span><span class="zlb">'+o.l+(o.p?'<small>'+o.p+'</small>':'')+'</span><button type="button" class="zrm" data-rm="'+id+'" aria-label="Remove">&times;</button></li>'}).join('')+'</ul><div class="zstub"><span>'+n+' saved</span><span>Due today: nothing</span></div>':'<p class="znone">Tap + on anything and it lands here.<br><button type="button" data-wq="Products">Products</button><button type="button" data-wq="Experiences">Experiences</button><button type="button" data-wq="Media">Media</button></p>';
+  $('#wr-p').textContent=pts()}
+ function open(m){draw();W.classList.remove('sent');W.classList.add('on');document.body.classList.add('lock');W.scrollTop=0;W.focus({preventScroll:true});if(m==='m')setTimeout(function(){var y=$('#wrpM').offsetTop-80;W.scrollTo({top:y,behavior:'smooth'})},350)}
+ function close(){W.classList.remove('on');document.body.classList.remove('lock')}
+ window.csWrap=open;
+ function msum(){var m=$('#m2s');if(m){var n=csL().length;m.textContent=n?n+' saved. Tap to see everything in one place.':'Nothing saved yet. Tap + on anything you like.'}}
+ var mb=$('#mb');if(mb)mb.addEventListener('click',function(){setTimeout(msum,50)});msum();
+ document.addEventListener('click',function(e){var o=e.target.closest('[data-open-list],#lp,[data-wrap]');if(o&&!W.contains(o)){e.preventDefault();e.stopImmediatePropagation();var x=$('#mx');if(o.closest('#menu')&&x)x.click();open(o.dataset.wrap||'')}},true);
+ W.addEventListener('click',function(e){if(e.target.closest('.zwkb')){close();return}
+  var r=e.target.closest('[data-rm]');if(r){toggle(r.dataset.zrm);draw();return}
+  var q=e.target.closest('[data-wq]');if(q){close();var c=$('.wqc[data-k="'+q.dataset.wq+'"]');c&&setTimeout(function(){c.click()},200);return}
+  if(e.target.closest('#wr-go')){var em=$('#wr-e').value.trim(),nt=$('#wr-n').value.trim();
+   var body='My collection:%0D%0A'+L.map(function(id){var o=lab(id);return '- '+encodeURIComponent(o.v+': '+o.l)}).join('%0D%0A')+'%0D%0A%0D%0AMembership points: '+pts()+(nt?'%0D%0A%0D%0ASomething for you:%0D%0A'+encodeURIComponent(nt):'')+(em?'%0D%0A%0D%0ASend it to: '+encodeURIComponent(em):'');
+   location.href='mailto:Carley.inquiries@gmail.com?subject='+encodeURIComponent('My collection + membership')+'&body='+body;W.classList.add('sent')}});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&W.classList.contains('on'))close()});
+})();
+</script>
+<style id="lcX">
+/* opening: the critique as the last beat before the scroll */
+.lyB .sg .cr{display:block;margin-top:14px;max-width:26ch;font:700 clamp(15px,4.2vw,20px)/1.3 var(--body);color:var(--ink);opacity:0;transition:opacity .8s ease}
+.lyB .sg .cr.on{opacity:1}
+@media(min-width:760px){.lyB .sg .cr{max-width:none;font-size:clamp(16px,1.4vw,22px)}}
+/* doors: two levels only */
+.dkk .d1{display:none!important}
+.dkk{margin:0 0 8px}
+.dkk .d2{font-size:clamp(17px,4.6vw,26px)!important}
+/* originals: lighter, with a tap-to-open aside */
+#orig .ohd .osub{max-width:30ch}
+#orig .oas{display:none!important}
+.ofd{margin:10px 0 0;padding:0;border:0;background:none;color:var(--hot);font:500 11px/1.5 var(--mono);letter-spacing:.16em;text-transform:uppercase;cursor:pointer;text-align:left}
+.ofd span{display:inline-block;margin-left:6px;transition:transform .3s}
+.ofd[aria-expanded="true"] span{transform:rotate(45deg)}
+.ofd em{display:block;max-height:0;overflow:hidden;font-style:normal;color:var(--paper);letter-spacing:.06em;text-transform:none;font:600 15px/1.4 var(--body);transition:max-height .4s ease,margin .4s ease}
+.ofd[aria-expanded="true"] em{max-height:60px;margin-top:6px}
+@media(min-width:900px){#orig .ohd{display:grid!important;grid-template-columns:1fr minmax(280px,38%);column-gap:40px;align-items:end}#orig .ohd h2{grid-row:1/3}#orig .ohd .osub{margin-top:0}}
+/* ode: a chapter index */
+#ode .od3{display:none!important}
+#ode .odg{grid-template-columns:1fr 1fr!important}
+.odx{margin:16px 0 18px;padding:18px 18px 8px;border-radius:22px;background:var(--ink);color:var(--paper)}
+.odx p{margin:0 0 10px;font-family:var(--disp);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;line-height:.9;font-size:clamp(24px,6.4vw,38px)}
+.odx p span{color:var(--hot)}
+.odx ol{list-style:none;margin:0;padding:0}
+.odx li button{display:flex;align-items:baseline;gap:12px;width:100%;padding:11px 0;border:0;border-top:1px solid rgba(244,238,228,.14);background:none;color:inherit;text-align:left;font:700 15px/1.3 var(--body);cursor:pointer}
+.odx li button small{font:500 10px var(--mono);letter-spacing:.16em;color:var(--hot);min-width:20px}
+.odx li button:hover{color:var(--hot)}
+@media(min-width:900px){.odx ol{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}}
+/* membership card, final copy */
+.zwm .zmt{font-size:clamp(34px,10vw,56px)!important}
+.zwm .zpts small{display:block;max-width:9ch;margin-left:auto;line-height:1.3}
+</style>
+<script>
+(function(){var $=function(q){return document.querySelector(q)};
+ /* opening */
+ var sg=$('.lyB .sg');if(sg&&!sg.querySelector('.cr')){sg.insertAdjacentHTML('beforeend','<span class="cr">Every idea here started as a critique of how we live.</span>');setTimeout(function(){var c=sg.querySelector('.cr');c&&c.classList.add('on')},2600)}
+ /* doors */
+ var wp=$('.wqpre');if(wp)wp.textContent='Save anything you like. It all waits for you at the end.';
+ /* originals */
+ function oc(){var os=$('#orig .osub');if(os){os.textContent='Some critiques became their own worlds.';if(!$('.ofd'))os.insertAdjacentHTML('afterend','<button type="button" class="ofd" aria-expanded="false">Full disclosure<span aria-hidden="true">+</span><em>I built every one of these for myself first.</em></button>')}}
+ oc();setTimeout(oc,400);
+ document.addEventListener('click',function(e){var b=e.target.closest('.ofd');if(b)b.setAttribute('aria-expanded',b.getAttribute('aria-expanded')!=='true')});
+ /* clients */
+ function cl(){var b=$('.sk2');if(b)b.innerHTML='I&rsquo;ve said yes to'}cl();setTimeout(cl,500);
+ /* ode: chapter index into Meet */
+ var CH=['No job title fits','Why three forms','Who I learned from','Where the originals came from','How I work with people','What&rsquo;s next'];
+ var g=$('#ode .odg');if(g&&!$('.odx'))g.insertAdjacentHTML('afterend','<div class="odx"><p>No r&eacute;sum&eacute;. <span>Six chapters instead.</span></p><ol>'+CH.map(function(c,i){return '<li><button type="button" data-mch="'+i+'"><small>0'+(i+1)+'</small>'+c+'</button></li>'}).join('')+'</ol></div>');
+ document.addEventListener('click',function(e){var b=e.target.closest('[data-mch]');if(!b)return;e.preventDefault();e.stopPropagation();var m=$('[data-meet]');m&&m.click();var n=b.dataset.mch;[500,900].forEach(function(t){setTimeout(function(){var p=$('#meetp'),c=$('#mc'+n);if(p&&c)p.scrollTop=c.getBoundingClientRect().top-p.getBoundingClientRect().top+p.scrollTop-12},t)})},true);
+ /* club card: the invitation */
+ var cb=$('.wclub .orft b');if(cb)cb.textContent='I built this so you could join it.';
+ var co=$('.wclub .ocl');if(co)co.textContent='The membership is free, and everything you saved comes with it.';
+ /* wrap-up membership card */
+ var M=$('#wrpM');if(M){M.querySelector('.zmk').textContent='Membership';M.querySelector('.zmt').innerHTML='No fee.<br>No feed.';var ps=M.querySelectorAll(':scope > p');if(ps[1])ps[1].textContent='Just members. Open door, best seats in the house.';var sm=M.querySelector('.zpts small');if(sm)sm.textContent='points for looking around';var ul=M.querySelector('ul');if(ul)ul.innerHTML='<li>First dibs on drops</li><li>Early dates</li><li>A seat in the studio while the next thing gets made</li>'}
+ var go=$('#wr-go');if(go)go.textContent='Send it. I’m in.';
 })();
 </script>
 <style id="lcL">
