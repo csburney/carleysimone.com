@@ -4103,6 +4103,7 @@ body.opB #thesis .lyB{display:block}
   var q=e.target.closest('[data-wq]');if(q){close();var c=$('.wqc[data-k="'+q.dataset.wq+'"]');c&&setTimeout(function(){c.click()},200);return}
   if(e.target.closest('#wr-go')){var em=$('#wr-e').value.trim(),nt=$('#wr-n').value.trim();
    var body='My collection:%0D%0A'+L.map(function(id){var o=lab(id);return '- '+encodeURIComponent(o.v+': '+o.l)}).join('%0D%0A')+'%0D%0A%0D%0AMembership points: '+pts()+(nt?'%0D%0A%0D%0ASomething for you:%0D%0A'+encodeURIComponent(nt):'')+(em?'%0D%0A%0D%0ASend it to: '+encodeURIComponent(em):'');
+   if(window.csExtra&&window.csExtra.length)body+='%0D%0A%0D%0A'+window.csExtra.map(encodeURIComponent).join('%0D%0A');
    location.href='mailto:Carley.inquiries@gmail.com?subject='+encodeURIComponent('My collection + membership')+'&body='+body;W.classList.add('sent')}});
  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&W.classList.contains('on'))close()});
 })();
@@ -4183,6 +4184,88 @@ body.opB #thesis .crb.on{opacity:1}
 (function(){var $=function(q){return document.querySelector(q)};
  var f=$('#thesis .l1');if(f&&!$('.crb')){f.insertAdjacentHTML('beforeend','<p class="crb">Every idea here started as a critique of how we live.</p>');setTimeout(function(){var c=$('.crb');c&&c.classList.add('on')},2600)}
  var cb=$('.wclub .orft b');if(cb)cb.textContent='I built this studio so you could join it too.';
+})();
+</script>
+<style id="lcZ">
+/* originals + practice sheets: three actions max */
+.ovg.zhide{display:none!important}
+/* client card: lighter, round close */
+.wkx .wx{width:40px!important;height:40px!important;min-width:40px;padding:0!important;border-radius:50%!important;display:grid!important;place-items:center;line-height:1!important;aspect-ratio:1}
+.wkx .st{display:none!important}
+.zcx .wkb{padding-bottom:28px}
+.zcx .zgi{margin:4px 0 14px;font:500 10px var(--mono);letter-spacing:.2em;text-transform:uppercase;opacity:.6}
+/* membership is automatic: one route */
+.f2co{display:none!important}
+.m2co{display:none!important}
+.m2top{grid-template-columns:1fr 52px!important}
+#wrp .znm{display:block;margin:12px auto 0;padding:6px 10px;border:0;background:none;color:var(--ink);opacity:.6;font:600 13px var(--body);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+#wrp.nomem .zwm{opacity:.35;filter:grayscale(1)}
+/* what else should we know */
+.zws2{margin-top:26px}
+.zchk{display:flex;gap:12px;align-items:center;width:100%;margin:0 0 8px;padding:14px 16px;border:1.5px solid rgba(18,12,20,.14);border-radius:16px;background:#fbf7f0;color:var(--ink);font:700 15px/1.3 var(--body);text-align:left;cursor:pointer}
+.zchk i{flex:none;width:22px;height:22px;border-radius:7px;border:1.5px solid rgba(18,12,20,.3);display:grid;place-items:center;font-style:normal;font-size:13px;color:#fff}
+.zchk[aria-pressed="true"]{border-color:var(--hot)}
+.zchk[aria-pressed="true"] i{background:var(--hot);border-color:var(--hot)}
+.zdet{display:none;margin:4px 0 6px;padding:16px;border-radius:18px;background:rgba(18,12,20,.05)}
+.zdet.on{display:block}
+.zdet p{margin:0 0 10px;font:700 14px/1.4 var(--body)}
+.zdet .zrow{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.zdet input,.zdet select{width:100%;box-sizing:border-box;padding:12px 14px;border:1.5px solid rgba(18,12,20,.14);border-radius:14px;background:#fbf7f0;color:var(--ink);font:600 15px var(--body)}
+.zdet select{grid-column:1/-1}
+/* Know Pie in the Sky: its own world */
+.ogw.kp{background:#f2efe7;color:#1b1a17}
+.ogw.kp .osc{background-color:#f2efe7;background-image:linear-gradient(rgba(27,26,23,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(27,26,23,.055) 1px,transparent 1px);background-size:22px 22px}
+.ogw.kp .oh::after{background:linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,0) 30%,rgba(242,239,231,0) 60%,#f2efe7)}
+.ogw.kp .ohs img{filter:grayscale(1) contrast(1.05)}
+.ogw.kp .onm{color:#1b1a17!important;font-family:var(--disp)!important;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;letter-spacing:-.01em}
+.ogw.kp .obd{position:relative;background:none!important;color:#1b1a17}
+.ogw.kp .obd .tg{background:#fbfaf6!important;border-color:rgba(27,26,23,.18)!important;color:#1b1a17!important}
+.ogw.kp .ovh{font-family:var(--mono)!important;letter-spacing:.18em;text-transform:uppercase;font-size:11px!important}
+.ogw.kp .ovh:before{content:"fig. " counter(kpf) " — ";counter-increment:kpf;color:var(--hot)}
+.ogw.kp .opx{counter-reset:kpf}
+.zkph{display:flex;justify-content:space-between;margin:0 0 14px;padding:0 0 10px;border-bottom:1px solid rgba(27,26,23,.25);font:500 10px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:#1b1a17}
+.zkph span:last-child{color:var(--hot)}
+.zkpn{margin:-4px 0 18px;padding-left:12px;border-left:2px solid var(--hot);font:500 12px/1.5 var(--mono);letter-spacing:.04em;color:#1b1a17;opacity:.8}
+.ogw.kp .ox{background:#1b1a17}
+.ogw.kp .ovh,.ogw.kp .otx,.ogw.kp .otx b,.ogw.kp .otx span,.ogw.kp .one,.ogw.kp .with,.ogw.kp .wi{color:#1b1a17!important;opacity:1}
+.ogw.kp .otx span{opacity:.65}
+.wkx .wkb{position:relative}
+.wkx .wx{position:absolute!important;right:14px!important;left:auto!important;top:14px!important}
+</style>
+<script>
+(function(){var $=function(q){return document.querySelector(q)},$$=function(q,r){return [].slice.call((r||document).querySelectorAll(q))};
+ /* three actions max, everywhere the practice actions render */
+ var PREF=['attend','get','host','fund','follow','build','apply'];
+ function cap(root){var gs=$$('.ovg',root);if(gs.length<=3)return;var keep=PREF.filter(function(v){return gs.some(function(g){return g.dataset.v===v})}).slice(0,3);gs.forEach(function(g){g.classList.toggle('zhide',keep.indexOf(g.dataset.v)<0)})}
+ function kp(g){if(!/Know Pie/.test(g.getAttribute('aria-label')||''))return;g.classList.add('kp');var b=g.querySelector('.obd');if(b&&!b.querySelector('.zkph'))b.insertAdjacentHTML('afterbegin','<div class="zkph"><span>Production notes</span><span>Sheet 07</span></div><p class="zkpn">How ideas actually get made: the budgets, the pivots, the parts nobody posts.</p>')}
+ new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.classList.contains('ogw')){cap(n);kp(n)}})})}).observe(document.body,{childList:true});
+ var sh=$('#sheet');if(sh)new MutationObserver(function(){cap(sh)}).observe(sh,{childList:true,subtree:true});
+ /* client names without a written case: a simple card, not the practice page */
+ var CX=document.createElement('div');CX.className='wkx zcx';CX.setAttribute('role','dialog');CX.setAttribute('aria-modal','true');CX.innerHTML='<div class="wkb"></div>';document.body.appendChild(CX);
+ var hasCase={};$$('#selected .swc .swpn').forEach(function(b){b.textContent.split(' · ').forEach(function(n){hasCase[n.trim()]=1})});
+ window.addEventListener('click',function(e){if(CX.contains(e.target))return;var b=e.target.closest('#wall .wn,#cl .cn');if(!b)return;var n=(b.querySelector('b')||b).textContent.trim();if(hasCase[n])return;
+  e.stopImmediatePropagation();e.preventDefault();var x=$('#allcx');if(b.closest('#wall')&&x)x.click();
+  CX.firstChild.innerHTML='<button class="wx" type="button" aria-label="Close" data-zx>&times;</button><p class="k">Client</p><h3>'+n+'</h3><p class="zgi">'+(b.dataset.g||'')+'</p><p class="ds">Placeholder: what we made together.</p><p class="qt">Placeholder: a line from them, in their words.</p>';
+  CX.classList.add('on');document.body.classList.add('lock')},true);
+ CX.addEventListener('click',function(e){if(e.target===CX||e.target.closest('[data-zx]')){CX.classList.remove('on');document.body.classList.remove('lock')}});
+ /* membership is automatic */
+ var mt=$('.m2col b');if(mt)mt.textContent='Your collection + membership';
+ /* the ending: what else should we know, details only if needed, opt-out */
+ var W=$('#wrp'),snd=W&&W.querySelector('.zwsend');
+ if(snd&&!$('.zws2')){snd.insertAdjacentHTML('beforebegin','<div class="zws2"><p class="zwk" style="margin-top:28px">What else should we know?</p><button type="button" class="zchk" data-k="follow" aria-pressed="false"><i>&#10003;</i>Keep me posted as things develop</button><button type="button" class="zchk" data-k="build" aria-pressed="false"><i>&#10003;</i>I want to build something with you</button><button type="button" class="zchk" data-k="apply" aria-pressed="false"><i>&#10003;</i>I&rsquo;d like to work on one of these</button><div class="zdet" id="zdet"><p>You saved something to book or commission. Three quick details and we can skip the back-and-forth:</p><div class="zrow"><input type="text" id="zd-d" placeholder="Date or season"><input type="text" id="zd-p" placeholder="Where"><select id="zd-b"><option value="">Budget range</option><option>Under $500</option><option>$500 to $2,000</option><option>$2,000 to $5,000</option><option>$5,000+</option><option>Not sure yet</option></select></div></div></div>');
+  var go=$('#wr-go');go.insertAdjacentHTML('afterend','<button type="button" class="znm" id="znm">No thanks, just send my picks</button>')}
+ function needs(){var L=csL();return L.some(function(id){var a=csAct(id);return a.t==='host'||/commission|book/i.test(a.l||'')})}
+ function sync(){var d=$('#zdet');if(d)d.classList.toggle('on',needs())}
+ var oW=window.csWrap;if(oW)window.csWrap=function(m){oW(m);sync()};
+ document.addEventListener('click',function(e){if(e.target.closest('[data-open-list],#lp,[data-wrap]'))setTimeout(sync,60)},true);
+ if(W)W.addEventListener('click',function(e){var c=e.target.closest('.zchk');if(c){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')!=='true');return}
+  if(e.target.closest('#znm')){var on=W.classList.toggle('nomem');$('#znm').textContent=on?'Actually, keep my membership':'No thanks, just send my picks';$('#wr-go').textContent=on?'Send my picks':'Send it. I’m in.';return}
+  if(e.target.closest('[data-rm]'))setTimeout(sync,50)},true);
+ /* fold the extra answers into the email draft */
+ var orig=Object.getOwnPropertyDescriptor(Location.prototype,'href');
+ document.addEventListener('click',function(e){if(!e.target.closest('#wr-go'))return;var ex=[];$$('.zchk[aria-pressed="true"]').forEach(function(c){ex.push(c.textContent.trim())});var d=$('#zdet.on');if(d){[['Date','#zd-d'],['Where','#zd-p'],['Budget','#zd-b']].forEach(function(f){var v=$(f[1]).value;if(v)ex.push(f[0]+': '+v)})}ex.push('Membership: '+(W.classList.contains('nomem')?'no thanks':'yes'));window.csExtra=ex},true);
+ /* work with carley */
+ var ww=$('.wwsub');if(ww)ww.innerHTML='Got a critique of your own? <b>Start with a sentence.</b>';
 })();
 </script>
 <style id="lcL">
