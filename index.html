@@ -5066,6 +5066,63 @@ body.incol .bar #mb .zbk{display:block}
  var oW=window.csWrap;window.csWrap=function(m){oW&&oW(m);setTimeout(hook,60);setTimeout(hook,700)};hook();
 })();
 </script>
+<style id="lcB3">
+/* actions on light pages */
+.opx.zlt .ovg[data-v] .opc .otx b,body .opx.zlt .ovg[data-v] .opc .otx b{color:#120c14!important}
+.opx.zlt .ovg[data-v] .opc{border-bottom-color:rgba(18,12,20,.14)!important}
+.opx.zlt .ovg:not(.zhide){border-top-color:rgba(18,12,20,.22)!important}
+.opx.zlt .ovg .opc .ic{border-color:rgba(18,12,20,.55)!important;color:#120c14!important}
+.opx.zlt .ovg .opc[aria-pressed="true"] .ic{color:#fff!important;border-color:var(--hot)!important}
+/* corner buttons step aside while you read */
+.bar{transition:transform .32s ease,opacity .32s ease}
+body.zhb .bar{transform:translateY(-130%);opacity:0}
+/* band: two deliberate lines */
+.crb{line-height:1.25}
+.crb small{display:block;font:500 10px var(--mono);letter-spacing:.22em;text-transform:uppercase;opacity:.7;margin-bottom:4px}
+.crb b{display:block;font-weight:800}
+/* the bridge into the doors, readable */
+#worlds .wq .zcrit{margin:0 0 8px!important;font:700 clamp(16px,1.6vw,19px)/1.35 var(--body)!important;letter-spacing:0!important;text-transform:none!important;color:var(--ink)!important}
+/* straight cut into collections */
+.wv,.wv.out{animation:none!important}
+/* pass: the panel punches, the sheet holds studio needs */
+#fp .fpft,#fp [data-fl="e"]{display:none!important}
+#fp [data-fl="n"]{display:block!important}
+#fp #fpn{display:none!important}
+/* first-word picker (draft only) */
+.zfw{position:absolute;z-index:9;left:50%;transform:translateX(-50%);top:74px;display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;justify-content:flex-start;gap:4px;max-width:92%;padding:5px;border-radius:999px;background:rgba(244,238,228,.92);box-shadow:0 6px 16px -10px rgba(0,0,0,.5)}
+.zfw button{padding:7px 11px;border:0;border-radius:999px;background:none;color:#120c14;font:700 12px var(--body);cursor:pointer}
+.zfw button[aria-pressed="true"]{background:#120c14;color:#f4eee4}
+</style>
+<script>
+(function(){var $=function(q){return document.querySelector(q)},$$=function(q){return [].slice.call(document.querySelectorAll(q))};
+ /* actions: detect light backgrounds */
+ function lum(c){var m=c.match(/\d+(\.\d+)?/g);if(!m)return -1;if(m[3]!==undefined&&+m[3]===0)return -1;return (.299*m[0]+.587*m[1]+.114*m[2])/255}
+ function lt(){$$('.opx').forEach(function(x){var e=x,L=-1;while(e&&L<0){L=lum(getComputedStyle(e).backgroundColor);e=e.parentElement}x.classList.toggle('zlt',L>.55)})}
+ var lq=0;new MutationObserver(function(){clearTimeout(lq);lq=setTimeout(lt,60)}).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['class','open']});setTimeout(lt,400);
+ /* corner buttons: hide on scroll down, back on scroll up */
+ var ly=scrollY,acc=0;addEventListener('scroll',function(){var y=scrollY,d=y-ly;ly=y;if(document.querySelector('#menu.on,#menu.open'))return;if(y<60){document.body.classList.remove('zhb');acc=0;return}acc=(d>0)===(acc>0)?acc+d:d;if(acc>24)document.body.classList.add('zhb');else if(acc<-12)document.body.classList.remove('zhb')},{passive:true});
+ /* band */
+ var c=$('.crb');if(c)c.innerHTML='<small>Carley Simone</small><b>Social Impact Production Studio</b>';
+ /* labels */
+ $$('#menu .m2big button b').forEach(function(b){if(b.textContent.trim()==='Go')b.textContent='Pull up'});
+ $$('.f2 .f2c [data-f2col="Experiences"],.foot [data-zc="Experiences"]').forEach(function(b){b.textContent='Pull up'});
+ var fm=$$('.z2 .forms b');if(fm.length===3){fm[0].textContent='Shop';fm[1].textContent='Pull up';fm[2].textContent='Watch & listen'}
+ /* founder blurb: its own words */
+ var bp=$('#ode .zbl p');if(bp)bp.innerHTML='I notice what isn’t working for people, say it out loud, then build the version I’d want to use. Some of it became <b>things you can hold</b>, some became <b>nights on your calendar</b>, some became <b>lessons you can replay.</b> All of it came through people, and most of it started as a complaint I couldn’t let go.';
+ /* club */
+ var co=$('.wclub .ocl');if(co)co.textContent='Free. Everything you saved comes with it.';
+ /* pass sheet: studio needs only */
+ function sh(){var h=$('#fp .fpfh b');if(h)h.textContent='Studio needs ↑';var t=$('#fp [data-ft="n"]');if(t&&t.getAttribute('aria-pressed')!=='true')t.click()}
+ var oW=window.csWrap;window.csWrap=function(m){oW&&oW(m);setTimeout(sh,80);setTimeout(sh,800)};sh();
+ /* first word: live picker on the draft */
+ var f=null,W=[];try{localStorage.removeItem('cs-fw')}catch(e){}
+ if(f&&!f.querySelector('.zfw')){f.insertAdjacentHTML('beforeend','<div class="zfw" role="group" aria-label="First word">'+W.map(function(w){return '<button type="button" data-fw="'+w+'">'+w+'</button>'}).join('')+'</div>');
+  var cur='Curious';try{cur=localStorage.getItem('cs-fw')||'Curious'}catch(e){}
+  function mk(){f.querySelectorAll('[data-fw]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.fw===cur)})}mk();
+  window.__csFW=function(){return cur};if(cur!=='Curious')setTimeout(function(){window.csOpReplay&&window.csOpReplay()},50);
+  f.addEventListener('click',function(e){var b=e.target.closest('[data-fw]');if(!b)return;e.stopPropagation();e.preventDefault();cur=b.dataset.fw;try{localStorage.setItem('cs-fw',cur)}catch(x){}mk();window.csOpReplay&&window.csOpReplay()},true)}
+})();
+</script>
 <style id="lcL">
 /* live-safe: no review toggles, no mock prices, no mock dates */
 .optg,#optb,#opp,.otg,.etg,.abx2{display:none!important}
