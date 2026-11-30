@@ -4431,11 +4431,105 @@ body.opB #thesis .crb.on{opacity:1}
  var oW=window.csWrap;window.csWrap=function(m){W.classList.remove('b2');var k2=$('#zb2');if(k2)k2.style.display='';var dn=W.querySelector('.zwdone');if(dn)dn.style.display='';oW(m);stub()};
 })();
 </script>
+<style id="lcT">
+/* ===== Friends of the Studio: the laminate ===== */
+#wrp.b2{background:#141015;color:#f4eee4}
+#wrp.b2 .zwtop{background:#141015}
+#wrp.b2 .zwtop small{color:#f4eee4}
+#wrp.b2 .zwkb{background:rgba(244,238,228,.1);color:#f4eee4}
+#wrp.b2 .zwi{padding-bottom:120px}
+#zb2 .zb2s,#zb2 .zb2c,#zb2 .zern,#zb2>.zned,#zb2 .zlv{display:none!important}
+.fz{position:relative;min-height:calc(100svh - 150px);display:flex;flex-direction:column;align-items:center}
+.fz .fzok{align-self:flex-end;margin:-46px 0 0;font:500 10px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:#7fd6a8}
+.fz .fzstrap{position:relative;width:46px;height:clamp(60px,9svh,150px);margin-top:-10px;background:var(--hot);overflow:hidden;transform-origin:top center}
+.fz .fzstrap span{position:absolute;left:50%;top:6px;transform:translateX(-50%);writing-mode:vertical-rl;white-space:nowrap;font:500 9px var(--mono);letter-spacing:.32em;text-transform:uppercase;color:#fff}
+.fz .fzrig{display:flex;flex-direction:column;align-items:center;transform-origin:50% -160px}
+.fz .fzclip{width:34px;height:18px;margin-top:-2px;border-radius:5px;background:linear-gradient(180deg,#dcdcdc,#8f8f8f);position:relative;z-index:2}
+.fz .fzbadge{position:relative;margin-top:-6px;width:min(230px,52vw,34svh);aspect-ratio:.7;border-radius:14px;background:#f4eee4;color:#120c14;padding:30px 20px 18px;box-shadow:0 30px 50px -24px rgba(0,0,0,.95);overflow:hidden;transform:rotate(2deg)}
+.fz .fzbadge:after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,rgba(255,255,255,.6) 42%,transparent 54%);pointer-events:none}
+.fz .fzslot{position:absolute;left:50%;top:11px;width:54px;height:9px;margin-left:-27px;border-radius:9px;background:#141015}
+.fz .fzaa{display:block;font-family:var(--disp);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;letter-spacing:-.02em;line-height:.84;font-size:clamp(48px,14vw,64px);color:var(--hot)}
+.fz .fzfs{display:block;margin-top:10px;font:500 10px var(--mono);letter-spacing:.24em;text-transform:uppercase}
+.fz .fzpun{position:absolute;left:18px;right:18px;bottom:20px;display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.fz .fzpun span{display:flex;flex-direction:column;align-items:center;gap:6px;font:500 7.5px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:rgba(18,12,20,.5)}
+.fz .fzpun i{width:22px;height:22px;border-radius:50%;border:1.5px dashed rgba(18,12,20,.32);box-sizing:border-box}
+.fz .fzpun span.on{color:#120c14}
+.fz .fzpun span.on i{border:0;background:#141015;box-shadow:inset 0 3px 5px rgba(0,0,0,.7)}
+.fz .fzjab{align-self:stretch;margin-top:24px}
+.fz .fzjab b{display:block;font-family:var(--disp);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;letter-spacing:-.02em;line-height:.86;font-size:clamp(38px,11vw,60px)}
+.fz .fzjab b span{color:var(--hot)}
+.fz .fzjab p{margin:10px 0 0;font:600 15px/1.4 var(--body);opacity:.85;max-width:30ch}
+.fz .fzzav2{align-self:stretch;display:flex;align-items:center;gap:10px;margin-top:22px}
+.fz .fzzav2 span{display:flex}
+.fz .fzzav2 i{width:28px;height:28px;margin-left:-8px;border-radius:50%;border:2px solid #141015;display:grid;place-items:center;font:800 10px var(--body);font-style:normal;color:#fff}
+.fz .fzzav2 i:first-child{margin-left:0}
+.fz .fzzav2 small{font:600 13px var(--body);opacity:.75}
+/* entrance */
+#wrp.b2 .fz .fzrig{animation:fzDrop 1.1s cubic-bezier(.3,1.4,.5,1) both}
+#wrp.b2 .fz .fzstrap{animation:fzStrap .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes fzStrap{from{height:0}}
+@keyframes fzDrop{0%{transform:translateY(-70vh) rotate(-10deg);opacity:0}55%{transform:translateY(0) rotate(6deg);opacity:1}75%{transform:rotate(-3deg)}100%{transform:rotate(0)}}
+.fz .fzpun span.on i{animation:fzPunch .45s cubic-bezier(.3,1.6,.5,1) both}
+#wrp.b2 .fz .fzpun span:nth-child(1).on i{animation-delay:1.05s}
+#wrp.b2 .fz .fzpun span:nth-child(2).on i{animation-delay:1.35s}
+@keyframes fzPunch{0%{transform:scale(2.2);opacity:0}60%{transform:scale(.85);opacity:1}100%{transform:scale(1)}}
+#wrp.b2 .fz .fzjab{animation:fzUp .6s ease 1.7s both}
+@keyframes fzUp{from{opacity:0;transform:translateY(12px)}}
+@media (prefers-reduced-motion:reduce){#wrp.b2 .fz *{animation:none!important}}
+/* fill your pass: the sheet */
+.fp{display:none}
+#wrp.b2 .fp{display:block;position:fixed;left:0;right:0;bottom:0;z-index:210;max-width:620px;margin:0 auto;border-radius:24px 24px 0 0;background:var(--hot);color:#fff;transform:translateY(calc(100% - 62px - env(safe-area-inset-bottom,0px)));transition:transform .5s cubic-bezier(.2,.8,.2,1);max-height:78svh;display:flex;flex-direction:column;animation:fzUp .5s ease 2s both}
+#wrp.b2 .fp.open{transform:none;background:#f4eee4;color:#120c14}
+.fp .fpfh{flex:none;display:flex;justify-content:space-between;align-items:center;width:100%;padding:22px 22px calc(18px + env(safe-area-inset-bottom,0px));border:0;background:none;color:inherit;cursor:pointer;position:relative}
+.fp .fpfh:before{content:"";position:absolute;left:50%;top:8px;width:40px;height:4px;margin-left:-20px;border-radius:4px;background:currentColor;opacity:.4}
+.fp .fpfh b{font:800 17px var(--body)}
+.fp .fpfh small{font:500 10px var(--mono);letter-spacing:.18em;text-transform:uppercase;opacity:.9}
+.fp.open .fpfh{padding-bottom:12px}
+.fp .fpfb{overflow:auto;padding:0 22px 26px}
+.fp .fpft{display:flex;border-bottom:1px solid rgba(18,12,20,.14);margin-bottom:6px}
+.fp .fpft button{flex:1;padding:0 0 12px;border:0;background:none;color:rgba(18,12,20,.45);font:500 10px var(--mono);letter-spacing:.22em;text-transform:uppercase;cursor:pointer}
+.fp .fpft button[aria-pressed="true"]{color:#120c14;box-shadow:inset 0 -2px 0 var(--hot)}
+.fp .fpfl{display:none}.fp .fpfl.on{display:block}
+.fp .fpfr{display:flex;align-items:center;gap:12px;width:100%;padding:15px 0;border:0;border-bottom:1px dashed rgba(18,12,20,.16);background:none;color:#120c14;text-align:left;font:700 15px/1.3 var(--body);cursor:pointer}
+.fp .fpfr i{flex:none;width:22px;height:22px;border-radius:50%;border:1.5px dashed rgba(18,12,20,.35);box-sizing:border-box}
+.fp .fpfr.done i{border:0;background:#141015;box-shadow:inset 0 3px 5px rgba(0,0,0,.6)}
+.fp .fpfr.done{opacity:.55}
+.fp .fpfr small{display:block;font:600 12px var(--body);opacity:.6;margin-top:2px}
+.fp .fpfr em{margin-left:auto;font:500 10px var(--mono);font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--hot);white-space:nowrap}
+.fp .fpfx{display:block;margin:16px auto 0;border:0;background:none;color:#120c14;opacity:.5;font:600 12px var(--body);text-decoration:underline;cursor:pointer}
+</style>
+<script>
+(function(){var $=function(q){return document.querySelector(q)},$$=function(q){return [].slice.call(document.querySelectorAll(q))};
+ var W=$('#wrp'),Z=$('#zb2');if(!W||!Z)return;
+ var P=[['joined','Joined'],['picks','Picks'],['review','Review'],['share','Share'],['show','Attend'],['help','Help']];
+ Z.insertAdjacentHTML('afterbegin','<div class="fz"><span class="fzok">Picks sent &#10003;</span><div class="fzstrap"><span>Friends of the Studio &middot; Friends of the Studio &middot; Friends</span></div><div class="fzrig"><i class="fzclip"></i><div class="fzbadge"><i class="fzslot"></i><b class="fzaa">All<br>access</b><span class="fzfs">Friend of the Studio</span><div class="fzpun">'+P.map(function(p){return '<span data-p="'+p[0]+'"><i></i>'+p[1]+'</span>'}).join('')+'</div></div></div>'+
+  '<div class="fzjab"><b>No fees. <span>No newsletter.</span></b><p>Only exclusive invites, collabs, first dibs and early dates.</p></div>'+
+  '<div class="fzzav2 zav"><span><i style="background:#ff5a36">J</i><i style="background:#8a5aa6">M</i><i style="background:#2f6b5b">A</i><i style="background:#c23a1a">T</i></span><small>Join 48 friends of the studio</small></div></div>');
+ /* the sheet: reuses the existing earn + need buttons so points keep working */
+ W.insertAdjacentHTML('beforeend','<div class="fp" id="fp"><button type="button" class="fpfh"><b>Fill your pass &uarr;</b><small id="fpn">4 punches to go</small></button><div class="fpfb"><div class="fpft"><button type="button" data-ft="e" aria-pressed="true">Earn</button><button type="button" data-ft="n" aria-pressed="false">Studio needs</button></div>'+
+  '<div class="fpfl on" data-fl="e"><button type="button" class="fpfr" data-earn="review"><i></i><span>Leave a Google review<small>Thirty seconds, big difference</small></span><em>Review</em></button><button type="button" class="fpfr" data-earn="share"><i></i><span>Send the studio to a friend</span><em>Share</em></button><button type="button" class="fpfr" data-earn="show"><i></i><span>Come to something you saved</span><em>Attend</em></button></div>'+
+  '<div class="fpfl zned" data-fl="n"><button type="button" class="fpfr" data-need="0"><i></i><span>A venue for March&rsquo;s Calm Concert<small>Indoor, 40 people</small></span><em>Help</em></button><button type="button" class="fpfr" data-need="1"><i></i><span>A sponsor for the grief retreat<small>Ten seats for families</small></span><em>Help</em></button><button type="button" class="fpfr" data-need="2"><i></i><span>A school that wants SEL<small>Spring, grades 3 to 8</small></span><em>Help</em></button></div>'+
+  '<button type="button" class="fpfx" id="zlv2">Leave Friends of the Studio</button></div></div>');
+ var F=$('#fp');
+ function st(){var E={};try{E=JSON.parse(localStorage.getItem('cs-earn')||'{}')}catch(e){}
+  var on={joined:1,picks:1,review:E.review,share:E.share,show:E.show,help:E.n0||E.n1||E.n2};
+  var left=0;$$('.fz .fzpun span').forEach(function(s){var v=!!on[s.dataset.p];if(v&&!s.classList.contains('on')&&W.classList.contains('b2')&&s.dataset.seen){s.querySelector('i').style.animationDelay='0s'}s.classList.toggle('on',v);s.dataset.seen=1;if(!v)left++});
+  $$('#fp .fpfr[data-earn]').forEach(function(b){b.classList.toggle('done',!!E[b.dataset.earn])});$$('#fp .fpfr[data-need]').forEach(function(b){b.classList.toggle('done',!!E['n'+b.dataset.need])});
+  $('#fpn').textContent=left?left+(left===1?' punch':' punches')+' to go':'Pass full';}
+ F.addEventListener('click',function(e){
+  if(e.target.closest('.fpfh')){F.classList.toggle('open');return}
+  var t=e.target.closest('[data-ft]');if(t){F.querySelectorAll('[data-ft]').forEach(function(b){b.setAttribute('aria-pressed',b===t)});F.querySelectorAll('[data-fl]').forEach(function(l){l.classList.toggle('on',l.dataset.fl===t.dataset.fpft)});return}
+  if(e.target.closest('#zlv2')){var l=$('#zlv');l&&l.click();F.classList.remove('open');return}
+  if(e.target.closest('[data-earn],[data-need]')){var x=e.target.closest('[data-earn],[data-need]');var ev=new MouseEvent('click',{bubbles:true});var proxy=Z.querySelector(x.dataset.earn?'[data-earn="'+x.dataset.earn+'"]':'[data-need="'+x.dataset.need+'"]');if(proxy)proxy.dispatchEvent(ev);setTimeout(st,60)}});
+ new MutationObserver(function(){if(W.classList.contains('b2')){F.classList.remove('open');$$('.fz .fzpun span').forEach(function(s){delete s.dataset.seen;s.querySelector('i').style.animationDelay=''});st()}}).observe(W,{attributes:true,attributeFilter:['class']});
+ st();
+})();
+</script>
 <style id="lcL">
 /* live-safe: no review toggles, no mock prices, no mock dates */
 .optg,#optb,#opp,.otg,.etg,.abx2{display:none!important}
 .vpr{display:none!important}
-.zav,.zned{display:none!important}
+.zav,.zned,[data-ft="n"]{display:none!important}
 .vsw,.cal[hidden]{display:none!important}
 #wbody .cdt,#wbody .cml{display:none!important}
 #wbody .crow{grid-template-columns:1fr auto!important}
