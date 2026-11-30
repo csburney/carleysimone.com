@@ -4576,6 +4576,40 @@ body.opB #thesis .crb{left:0!important;right:0!important;bottom:0!important;tran
 (function(){var W=document.getElementById("wrp");if(!W)return;function fit(){var st=document.querySelector(".fz .fzstrap"),r=document.querySelector(".fz .fzrig");if(st&&r&&W.classList.contains("b2"))st.style.setProperty("height",(r.offsetTop+92)+"px","important")}
  new MutationObserver(function(){setTimeout(fit,30);setTimeout(fit,400)}).observe(W,{attributes:true,attributeFilter:["class"]});addEventListener("resize",fit)})();
 </script>
+<style id="lcM">
+/* opening locked to B */
+.optg{display:none!important}
+/* Meet: trimmed chapters */
+#mc0 .mpull,#mc1 .m3,#mc1 .mtxt.sm{display:none!important}
+/* clients wall: no repeated quote */
+#allc .rq:before,#allc .rq:after,#allc .rq figcaption{display:none!important}
+#allc .rq blockquote:before{display:none!important}
+/* the turn: less dead air */
+#op2{height:160svh!important}
+/* product + media cards: the critique line replaces the description */
+#wbody .vtx .gp~.vd,#wbody .mcv .gp~.dek{display:none!important}
+</style>
+<script>
+(function(){var $=function(q){return document.querySelector(q)};
+ try{localStorage.setItem('cs-opn','B')}catch(e){}var ob=$('[data-opn="B"]');if(ob&&!document.body.classList.contains('opB'))ob.click();
+ /* Meet copy */
+ var ml=$('#mc0 .mlede');if(ml)ml.innerHTML='For ten years I&rsquo;ve followed jobs, partnerships and ideas I couldn&rsquo;t leave alone. No title could hold all of it, so I built one: <b>Social Impact Production Studio</b>.';
+ var m1=$('#mc1 .mtxt:not(.sm)');if(m1&&!$('#mc1 .zf'))m1.insertAdjacentHTML('afterend','<p class="mtxt zf">The idea decides the form: something to hold, something to show up to, something to replay.</p>');
+ var m2=$('#mc2 .mtxt');if(m2)m2.textContent='Most of my career came through people who opened a door, shared what they knew, or let me experiment. Sometimes the resource is a person. Sometimes it’s a place. Sometimes it’s permission.';
+ var m3=$('#mc3 .mtxt');if(m3)m3.textContent='Every original started as a critique I couldn’t shake. Some were mine. Some I noticed in the people around me. Instead of waiting, I started building.';
+ var m5=$('#mc5 .mtxt');if(m5)m5.textContent='Still curious. Still building. This studio is a record of what’s happened and a place for what hasn’t.';
+ /* clients */
+ var cl=$('.c30l');if(cl)cl.textContent='clients and partners';
+ var bq=$('#allc-h');if(bq)bq.textContent='Everyone I’ve said yes to.';
+ /* Friends of the Studio, everywhere */
+ function sent(){try{return localStorage.getItem('cs-sent')&&!localStorage.getItem('cs-left')}catch(e){return false}}
+ function menu(){var b=$('.m2col b');if(b)b.textContent=sent()?'Your collection + pass':'Your collection'}
+ menu();var mb=$('#mb');if(mb)mb.addEventListener('click',function(){setTimeout(menu,60)});
+ var cb=$('.wclub .ocl');if(cb)cb.textContent='Friends of the Studio is free, and everything you saved comes with it.';
+ var cg=$('.wclub .wgo');if(cg)cg.innerHTML='Become a Friend of the Studio <i aria-hidden="true">&rarr;</i>';
+ document.querySelectorAll('.f2c [data-portal]').forEach(function(b){b.textContent='Friends of the Studio';b.removeAttribute('data-portal');b.setAttribute('data-wrap','')});
+})();
+</script>
 <style id="lcL">
 /* live-safe: no review toggles, no mock prices, no mock dates */
 .optg,#optb,#opp,.otg,.etg,.abx2{display:none!important}
