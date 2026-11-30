@@ -3412,10 +3412,10 @@ function fit(){var g=Math.max(22,Math.min(innerWidth*.05,72)),tw=innerWidth-2*g;
  $$('.o2tt span').forEach(function(d){d.style.fontSize='100px';d.style.display='inline-block';var w=d.getBoundingClientRect().width;if(w>0)d.style.fontSize=(100*tw/w)+'px';d.style.display='block'});
  QP.style.setProperty('--k',1);var w=QP.getBoundingClientRect().width;K0=w>0?Math.max(1.4,(tw*.98)/w):3}
 function ease(t){return t<0?0:t>1?1:1-Math.pow(1-t,3)}
-function upd(){if(!B.classList.contains('o2on'))return;var r=OP.getBoundingClientRect(),span=r.height-innerHeight,p=span>0?Math.min(1,Math.max(0,-r.top/span)):0;
- var k=K0+(1-K0)*ease(p/.32);QP.style.setProperty('--k',k.toFixed(4));
+function upd(){if(!B.classList.contains('o2on'))return;var r=OP.getBoundingClientRect(),span=r.height-innerHeight,pt=span>0?Math.min(1,Math.max(0,-r.top/span)):0;window.__o2t=pt;if(window.__o2s==null)window.__o2s=pt;var p=window.__o2s;OP.style.setProperty('--fo',ease((p-.7)/.2).toFixed(3));if(Math.abs(pt-p)>.0015&&!window.__o2r)window.__o2r=requestAnimationFrame(function(){window.__o2r=0;window.__o2s+=(window.__o2t-window.__o2s)*.12;upd()});
+ var k=K0+(1-K0)*ease(p/.3);QP.style.setProperty('--k',k.toFixed(4));
  $('.o2q').style.setProperty('--mo',ease((p-.3)/.08).toFixed(3));
- var st=[.3,.32,.42,.52];QW.forEach(function(w,i){w.style.setProperty('--wo',ease((p-st[i])/.09).toFixed(3))});
+ var st=[.26,.28,.36,.44];QW.forEach(function(w,i){w.style.setProperty('--wo',ease((p-st[i])/.09).toFixed(3))});
  SIG.style.setProperty('--so',ease((p-.6)/.1).toFixed(3));
  if(B.classList.contains('o2C'))B.classList.toggle('o2nb',p<.93&&r.bottom>0);
  if(B.classList.contains('o2A')&&!flown&&scrollY>30)fly()}
@@ -4876,7 +4876,7 @@ body .opx .ovg[data-v] .opc .otx b{color:#f4eee4!important;font-family:var(--bod
 #ode .odx .zq button{all:unset;cursor:pointer;padding:16px 16px 18px;border-radius:18px;background:rgba(244,238,228,.07);font-family:var(--disp);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;font-size:clamp(20px,2.2vw,30px);line-height:.92;color:#f4eee4;position:relative}
 #ode .odx .zq button i{position:absolute;right:12px;bottom:10px;font:700 14px var(--body);font-style:normal;color:var(--hot)}
 #ode .odx .zq button:hover{background:var(--hot);color:#120c14}
-#ode .odx>*:not(.zq):not(.zqk){display:none!important}
+#ode .odx>*:not(.zq):not(.zqk):not(.zbl){display:none!important}
 #ode .odx .zqk{margin:0;font:500 10px var(--mono);letter-spacing:.22em;text-transform:uppercase;color:var(--hot)}
 @media(max-width:700px){#ode .odx .zq{grid-template-columns:1fr}#ode .odx .zq button{font-size:26px}}
 /* 7 meet: no gap, strip full width, no repeated kickers */
@@ -4930,6 +4930,140 @@ body .opx .ovg[data-v] .opc .otx b{color:#f4eee4!important;font-family:var(--bod
  var D={'#orig':['media/f0cb6489c5.jpg','Critiques that became series.'],'#clients':['media/9bab911f46.jpg','Who I’ve said yes to.'],'':['media/d22.jpg','The critic behind the critiques.'],'#wwcs':['media/1448b5b69f.jpg','Book, commission or partner.']};
  $$('#menu .m2g button').forEach(function(b){var k=b.dataset.m2go||'',d=D[k];if(!d)return;var t=b.textContent;b.innerHTML='<img src="'+d[0]+'" alt=""><span class="zl"><b>'+t+'</b><small>'+d[1]+'</small></span>'});
 var Q=$('#op2 .o2p');if(Q){Q.textContent='Pushing ideas';var ws=$$('#op2 .o2w');if(ws[0])ws[0].classList.add('zgo');if(ws[1])ws[1].innerHTML='into <b>function,</b>';if(ws[2])ws[2].innerHTML='<b>culture</b>';if(ws[3])ws[3].innerHTML='and <b>habit.</b>';[300,1200,3000].forEach(function(t){setTimeout(function(){dispatchEvent(new Event('resize'));dispatchEvent(new Event('scroll'))},t)});var op=$('#op2'),done=0;if(op&&'IntersectionObserver' in window)new IntersectionObserver(function(e){if(e[0].isIntersecting&&done<2){done++;dispatchEvent(new Event('resize'))}}).observe(op);(document.fonts&&document.fonts.ready||Promise.resolve()).then(function(){dispatchEvent(new Event('resize'))})}
+})();
+</script>
+<style id="lcB2">
+/* band: name the place */
+/* pushing ideas: eases behind the scroll, then folds into a band */
+#op2{height:175svh!important;background:var(--ink)}
+#op2 .o2s{top:calc(var(--fo,0)*(100svh - 64px));height:calc(100svh - var(--fo,0)*(100svh - 64px))!important}
+#op2 .o2s::after{content:"";position:absolute;inset:0;background:var(--hot);opacity:calc((var(--fo,0) - .35)*1.6);pointer-events:none;z-index:1}
+#op2 .o2q{opacity:calc(1 - var(--fo,0)*3)!important}
+#op2 .o2sig{display:none!important}
+#op2 .zfold{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);z-index:2;margin:0;padding:0 16px;text-align:center;font:700 clamp(13px,1.6vw,16px)/1.3 var(--body);color:var(--ink);opacity:calc((var(--fo,0) - .6)*2.5);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#op2 .zfold b{font-family:var(--disp);font-weight:800;font-stretch:75%;font-variation-settings:"wdth" 75;text-transform:uppercase;letter-spacing:.01em;font-size:1.15em}
+/* menu: calmer photos, fresh labels */
+#menu img{filter:grayscale(1) sepia(.45) hue-rotate(225deg) saturate(1.3) brightness(.62);transition:filter .3s ease}
+#menu button:hover img,#menu button:focus-visible img{filter:none}
+/* collections: back is the left corner button */
+body.incol .bar .brand{display:none!important}
+.bar #mb .zbk{display:none}
+body.incol .bar #mb .zmi{display:none}
+body.incol .bar #mb .zbk{display:block}
+/* doors to originals: a little more air on wide screens */
+@media(min-width:900px){#orig{padding-top:calc(var(--zgap,0px) + 56px)!important}}
+/* practice actions on Know Pie's grid paper */
+.kp .opx .ovg[data-v] .opc .otx b,.ogw.kp .opx .ovg[data-v] .opc .otx b{color:#1b1a17!important}
+.kp .opx .ovg[data-v] .opc{border-bottom-color:rgba(27,26,23,.22)!important}
+.kp .opx .ovg:not(.zhide){border-top-color:rgba(27,26,23,.3)!important}
+.kp .opx .ovg .opc .ic{border-color:#1b1a17!important;color:#1b1a17!important}
+.kp .opx .ovg .opc[aria-pressed="true"] .ic{color:#fff!important}
+.kp .zkph span:last-child,.kp .obd>.wi,.kp .obd>.one{display:none!important}
+/* clients: room, buckets, a real button */
+#clients{padding-bottom:72px!important}
+.zbk2{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.zbk2 button{padding:9px 14px;border:1px solid rgba(244,238,228,.25);border-radius:999px;background:none;color:#f4eee4;font:700 13px var(--body);cursor:pointer}
+.zbk2 button:hover{background:#f4eee4;color:#120c14}
+#clients #seeall{display:inline-flex!important;align-items:center;gap:10px;margin:26px auto 0;padding:14px 22px!important;border-radius:999px;background:#f4eee4!important;color:#120c14!important;font:800 15px var(--body)!important}
+#clients .zsaw{display:flex;justify-content:center}
+/* ode: a straight blurb, cut off on purpose */
+#ode .odx .zq,#ode .odx .zqk{display:none!important}
+#ode .odx{display:block!important;background:none!important;padding:0!important}
+#ode .odx>*:not(.zbl){display:none!important}
+#ode .zbl{position:relative;margin-top:18px;padding:22px 22px 70px;border-radius:22px;background:#120c14;color:#f4eee4}
+#ode .zbl p{margin:0;max-height:7.2em;overflow:hidden;font:600 clamp(16px,1.5vw,19px)/1.5 var(--body);-webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent)}
+#ode .zbl p b{color:var(--hot);font-weight:700}
+#ode .zbl button{position:absolute;right:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border:0;border-radius:999px;background:var(--hot);color:#120c14;font:800 14px var(--body);cursor:pointer}
+#ode .odx>div.zbl{display:block!important}
+#ode .odm{display:none!important}
+#ode .odx .zbl p{display:block!important;text-transform:none!important;font-family:var(--body)!important;font-stretch:normal!important;font-variation-settings:normal!important;letter-spacing:0!important;line-height:1.5!important;font-weight:600!important;font-size:clamp(16px,1.5vw,19px)!important;margin:0!important}
+#clients #seeall{position:static!important;transform:none!important}
+.f2 .f2c a,.f2 .f2c button{display:block}
+/* club: the fear of missing out */
+.wclub .orft>b{font-size:clamp(26px,3.4vw,40px)!important}
+/* footer */
+.foot .fpr{display:none!important}
+/* ending, first step */
+#wrp .zgk,#wrp .zhint,#wrp label[for="wr-n"],#wrp #wr-n{display:none!important}
+#wrp:not(.pk) .zgive{background:rgba(244,238,228,.08);color:rgba(244,238,228,.5)}
+#wrp:not(.pk) .zgive .zwsend{opacity:.45;pointer-events:none}
+/* the pass */
+.fz{display:flex;flex-direction:column}
+.fz .fzjab{order:2!important;margin-top:22px}
+.fz .fzrig{order:1;margin-top:0!important}
+.fz .fzstrap{top:-140px!important}
+.fz .fzzav2{order:4}
+.fz .fzbadge .fzpun{display:none!important}
+.fz .fzaa{font-size:clamp(40px,11vw,56px)!important;line-height:.86!important}
+.zpass{order:3;margin-top:22px;padding:18px;border-radius:22px;background:rgba(244,238,228,.06)}
+.zpass .zph{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 14px}
+.zpass .zph b{font:800 20px var(--body);color:#f4eee4}
+.zpass .zph small{font:500 10px var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--hot)}
+.zpass .zpg{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.zpass .zpt{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 6px;border-radius:16px;background:rgba(244,238,228,.05);text-align:center}
+.zpass .zpt i{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:2px dashed rgba(244,238,228,.35);font:800 18px var(--body);font-style:normal;color:transparent}
+.zpass .zpt b{font:700 13px var(--body);color:#f4eee4}
+.zpass .zpt small{font:600 11px/1.3 var(--body);color:rgba(244,238,228,.55)}
+.zpass .zpt.on i{border:0;background:var(--hot);color:#120c14}
+.zpass .zpt.on small{display:none}
+.zpass .zpt.nx{background:rgba(255,90,54,.14);box-shadow:inset 0 0 0 1.5px var(--hot)}
+.zpass .zpt.nx i{border-color:var(--hot)}
+.zpass .zgo{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding:16px 20px;border-radius:999px;background:var(--hot);color:#120c14;font:800 15px var(--body)}
+.zpass .zgo[hidden]{display:none}
+</style>
+<script>
+(function(){var $=function(q){return document.querySelector(q)},$$=function(q){return [].slice.call(document.querySelectorAll(q))};
+ /* band */
+ var c=$('.crb');if(c)c.textContent='Carley Simone · Social Impact Production Studio';
+ /* pushing fold */
+ var os=$('#op2 .o2s');if(os&&!os.querySelector('.zfold'))os.insertAdjacentHTML('beforeend','<p class="zfold"><b>Pushing ideas</b> into function, culture and habit.</p>');
+ /* menu labels */
+ var ML={Products:['Shop'],Experiences:['Go'],Media:['Watch & listen']};
+ $$('#menu .m2big button').forEach(function(b){var t=b.querySelector('b');if(t&&ML[t.textContent.trim()])t.textContent=ML[t.textContent.trim()][0]});
+ var MG={'#orig':['Series','Critiques that became series.'],'#clients':['Who’s said yes','Clients and partners.'],'':['Our founder','The critic behind the critiques.'],'#wwcs':['Book, commission, partner','Work with Carley.']};
+ $$('#menu .m2g button').forEach(function(b){var d=MG[b.dataset.m2go||''];if(!d)return;var x=b.querySelector('.zl b'),y=b.querySelector('.zl small');if(x)x.textContent=d[0];if(y)y.textContent=d[1]});
+ /* back arrow in the left corner inside collections */
+ var mb=$('#mb');if(mb&&!mb.querySelector('.zbk')){mb.insertAdjacentHTML('beforeend','<svg class="zbk" viewBox="0 0 22 22" aria-hidden="true"><path d="M13.5 5 7 11l6.5 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+  mb.addEventListener('click',function(e){if(!document.body.classList.contains('incol'))return;e.preventDefault();e.stopImmediatePropagation();var br=$('#brand');if(br)br.click()},true)}
+ new MutationObserver(function(){if(mb)mb.setAttribute('aria-label',document.body.classList.contains('incol')?'Back':'Open menu');setTimeout(tint,80)}).observe(document.body,{attributes:true,attributeFilter:['class']});
+ /* collection title reads on any background */
+ function lum(c){var m=c.match(/\d+(\.\d+)?/g);if(!m)return -1;if(m[3]!==undefined&&+m[3]===0)return -1;return (.299*m[0]+.587*m[1]+.114*m[2])/255}
+ function tint(){$$('.cht .wtn').forEach(function(t){var e=t.parentElement,L=-1;while(e&&L<0){L=lum(getComputedStyle(e).backgroundColor);e=e.parentElement}if(L<0)L=lum(getComputedStyle(document.body).backgroundColor);t.style.setProperty('color',L>.55?'#120c14':'#f4eee4','important')})}
+ setTimeout(tint,500);
+ /* action icons */
+ var CK='<path d="M5 12.5l4.5 4.5L19 7.5"/>';
+ var IC={host:'<path d="M4 11.2 12 4.8l8 6.4V20H4z"/><path d="M10 20v-5.2h4V20"/>',fund:'<path d="M2.5 10.5 6 7l4 1.6"/><path d="M21.5 10.5 18 7l-5 1.5-3.6 3.2a1.4 1.4 0 0 0 1.9 2.1l2.2-1.6 4.8 4.3"/><path d="M6 7v6.5l4.8 4.3a1.3 1.3 0 0 0 1.9-1.6"/><path d="M9 16.2l1.6 1.4"/>',get:'<path d="M3 4.5h2.6l2.2 10.5h10.1l2-7.3H6.6"/><circle cx="9.5" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/>',follow:'<path d="M6 16.5v-5.3a6 6 0 0 1 12 0v5.3l1.6 2H4.4z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>',build:'<path d="M15 3.8a4.6 4.6 0 0 0-4.4 6L4 16.4 7.6 20l6.6-6.6a4.6 4.6 0 0 0 6-4.4l-2.9 2.9-3.2-.6-.6-3.2z"/>',apply:'<path d="M4.5 19.5 5.6 15 15.8 4.8l3.4 3.4L9 18.4z"/><path d="M13.6 7l3.4 3.4"/>'};
+ function icons(root){$$((root?'':'')+'.opx .ovg[data-v]').forEach(function(g){var v=g.dataset.v,svg=IC[v];if(!svg)return;g.querySelectorAll('.opc .ic').forEach(function(i){if(i.dataset.zi===v)return;i.dataset.zi=v;i.innerHTML='<svg class="i0" viewBox="0 0 24 24">'+svg+'</svg><svg class="i1" viewBox="0 0 24 24">'+CK+'</svg>'})})}
+ icons();new MutationObserver(function(){icons()}).observe(document.body,{childList:true,subtree:true});
+ /* Know Pie: one production note */
+ $$('.zkpn').forEach(function(p){p.textContent='Behind-the-scenes breakdowns of how ideas actually get made: the budgets, the pivots, the parts nobody posts.'});
+ var kpo=new MutationObserver(function(){$$('.zkpn').forEach(function(p){if(!/Behind-the-scenes/.test(p.textContent))p.textContent='Behind-the-scenes breakdowns of how ideas actually get made: the budgets, the pivots, the parts nobody posts.'})});kpo.observe(document.body,{childList:true,subtree:true});
+ /* clients: buckets under the count, real see-all button */
+ var cw=$('#clients .c30w'),G=['Education','Wellness','Deathcare','Art','Culture','Food','Healthcare'];
+ if(cw&&!$('.zbk2')){cw.insertAdjacentHTML('afterend','<div class="wrap"><div class="zbk2">'+G.map(function(g){return '<button type="button" data-zg="'+g+'">'+g+'</button>'}).join('')+'</div></div>');
+  $('.zbk2').addEventListener('click',function(e){var b=e.target.closest('[data-zg]');if(!b)return;var sa=$('#seeall');if(sa)sa.click();setTimeout(function(){var f=$('#allc [data-g="'+b.dataset.zg+'"]');if(f)f.click()},250)})}
+ var sa=$('#seeall');if(sa&&!sa.parentElement.classList.contains('zsaw')){var w=document.createElement('div');w.className='zsaw wrap';$('#clients').appendChild(w);w.appendChild(sa)}
+ /* ode blurb */
+ var od=$('#ode .odx');if(od&&!od.querySelector('.zbl')){od.insertAdjacentHTML('beforeend','<div class="zbl"><p>Ten years across industries, mostly hired as a consultant. When no job title fit, I named the work instead: <b>Social Impact Production Studio.</b> Most of my access, and most of my profit, came through people. Every original here started as a critique I couldn’t shake, and this site is my attempt to curate a piece of my legacy.</p><button type="button" data-meet>More about me <span aria-hidden="true">&rarr;</span></button></div>')}
+ /* club */
+ var ch=$('.wclub .orft>b');if(ch)ch.textContent='This part’s for Friends of the Studio.';
+ var cg=$('.wclub .wgo');if(cg)cg.textContent='Did you join yet?';
+ /* footer */
+ var mf=$('.foot .mmf');if(mf)mf.innerHTML='<div><p>The studio</p><a href="#work" data-zc="Products">Shop</a><a href="#work" data-zc="Experiences">Go</a><a href="#work" data-zc="Media">Watch &amp; listen</a><a href="#orig">Series</a></div><div><p>Practices</p><a href="calm-concerts/">Calm Concerts</a><a href="sel-teaching/">SEL teaching</a><a href="in-good-company/">In Good Company</a><a href="lifestyle-meets-legacy/">Lifestyle Meets Legacy</a><a href="art/">ART by Carley Simone</a><a href="brand-activations/">Brand Activations</a><a href="community-stewardship/">Community Stewardship</a><a href="know-pie-in-the-sky/">Know Pie in the Sky</a><a href="dnd-imoutside/">DND_IMOUTSIDE</a></div><div><p>People</p><a href="#clients">Who’s said yes</a><a href="#" data-meet>Our founder</a><a href="#" data-wrap="m">Friends of the Studio</a></div><div><p>Contact</p><a href="mailto:Carley.inquiries@gmail.com">Email</a><a href="#wwcs">Book, commission, partner</a></div>';
+ var f2=$('.f2 .f2c');if(f2)f2.innerHTML='<div><p>The studio</p><button type="button" data-f2col="Products">Shop</button><button type="button" data-f2col="Experiences">Go</button><button type="button" data-f2col="Media">Watch &amp; listen</button><a href="#orig">Series</a><a href="#clients">Who’s said yes</a><button type="button" data-meet>Our founder</button><button type="button" data-wrap>Friends of the Studio</button><a href="#wwcs">Book, commission, partner</a></div><div><p>Practices</p><a href="calm-concerts/">Calm Concerts</a><a href="sel-teaching/">SEL teaching</a><a href="in-good-company/">In Good Company</a><a href="lifestyle-meets-legacy/">Lifestyle Meets Legacy</a><a href="art/">ART by Carley Simone</a><a href="brand-activations/">Brand Activations</a><a href="community-stewardship/">Community Stewardship</a><a href="know-pie-in-the-sky/">Know Pie in the Sky</a><a href="dnd-imoutside/">DND_IMOUTSIDE</a></div>';
+ document.addEventListener('click',function(e){var a=e.target.closest('.foot [data-zc]');if(!a)return;e.preventDefault();var d=$('[data-f2col="'+a.dataset.zc+'"]');if(d)d.click()},true);
+ /* the pass */
+ var aa=$('.fz .fzaa');if(aa)aa.innerHTML='On<br>the list';
+ var fz=$('.fz');
+ var PT=[['joined','Joined','You’re on the list'],['picks','Picks','Saved something'],['review','Review','Leave a Google review'],['share','Share','Send the studio to a friend'],['show','Attend','Come to something you saved'],['help','Help','Help with a studio need']];
+ function pass(){var fz=$('.fz');if(!fz)return;var zp=fz.querySelector('.zpass');if(!zp){fz.insertAdjacentHTML('beforeend','<div class="zpass"><p class="zph"><b>Your pass</b><small id="zpn"></small></p><div class="zpg">'+PT.map(function(t){return '<button type="button" class="zpt" data-zp="'+t[0]+'"><i>&#10003;</i><b>'+t[1]+'</b><small>'+t[2]+'</small></button>'}).join('')+'</div><button type="button" class="zgo" id="zgo"></button></div>');zp=fz.querySelector('.zpass')}
+  var left=0,nx=null;PT.forEach(function(t){var on=!!fz.querySelector('.fzpun [data-p="'+t[0]+'"].on');var el=zp.querySelector('[data-zp="'+t[0]+'"]');el.classList.toggle('on',on);el.classList.remove('nx');if(!on){left++;if(!nx)nx=t}});
+  $('#zpn').textContent=left?left+' to go':'Full pass';var g=$('#zgo');
+  if(nx){zp.querySelector('[data-zp="'+nx[0]+'"]').classList.add('nx');g.hidden=false;g.dataset.zp=nx[0];g.innerHTML='<span>Next: '+nx[2]+'</span><span aria-hidden="true">&rarr;</span>'}else g.hidden=true}
+ function act(k){var r=$('#fp [data-earn="'+k+'"]');if(k==='help'){var t=$('#fp [data-ft="n"]');if(t)t.click();var h=$('#fp .fpfh');if(h&&!$('#fp').classList.contains('open'))h.click();return}if(r){r.click();return}}
+ document.addEventListener('click',function(e){var b=e.target.closest('.zpass [data-zp]');if(!b||b.classList.contains('on'))return;act(b.dataset.zp)});
+ function hook(){var pu=$('.fz .fzpun');if(pu&&!pu.dataset.zh){pu.dataset.zh=1;new MutationObserver(pass).observe(pu,{attributes:true,subtree:true,attributeFilter:['class']})}pass()}
+ var oW=window.csWrap;window.csWrap=function(m){oW&&oW(m);setTimeout(hook,60);setTimeout(hook,700)};hook();
 })();
 </script>
 <style id="lcL">
