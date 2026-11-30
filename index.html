@@ -4525,6 +4525,57 @@ body.opB #thesis .crb.on{opacity:1}
  st();
 })();
 </script>
+<script id="lcS2">
+/* remember that picks were sent: reopening goes straight to the pass; leaving can be undone */
+(function(){var W=document.getElementById('wrp');if(!W)return;
+ function g(k){try{return localStorage.getItem(k)}catch(e){return null}}function s(k,v){try{v==null?localStorage.removeItem(k):localStorage.setItem(k,v)}catch(e){}}
+ document.addEventListener('click',function(e){if(e.target.closest('#wr-go')){s('cs-sent','1');s('cs-left',null)}if(e.target.closest('#zlv,#zlv2')){s('cs-left','1')}},true);
+ var oW=window.csWrap;window.csWrap=function(m){oW(m);var dn=W.querySelector('.zwdone');
+  if(g('cs-sent')&&!g('cs-left')){W.classList.add('b2');W.scrollTop=0;if(dn)dn.style.display='none'}
+  else if(g('cs-sent')&&g('cs-left')&&dn){dn.style.display='block';dn.innerHTML='Your picks are on their way. <button type="button" id="zrj" style="border:0;background:none;padding:0;color:var(--hot);font:inherit;text-decoration:underline;cursor:pointer">Rejoin Friends of the Studio</button>'}};
+ W.addEventListener('click',function(e){if(e.target.closest('#zrj')){s('cs-left',null);var k=document.getElementById('zb2');if(k)k.style.display='';W.classList.add('b2');W.scrollTop=0}});
+})();
+</script>
+<style id="lcP">
+/* 1 opening: nothing spills, nothing overlaps */
+.lyB .sg b{max-width:86vw;font-size:clamp(17px,4.8vw,26px)!important;line-height:1.12!important}
+.optg{top:calc(env(safe-area-inset-top,0px) + 18px)!important;bottom:auto!important;right:16px!important}
+body.opB #thesis .crb{left:0!important;right:0!important;bottom:0!important;transform:none!important;width:auto!important;max-width:none!important;border-radius:0!important;padding:16px 22px calc(18px + env(safe-area-inset-bottom,0px))!important;background:var(--ink)!important;color:#f4eee4!important;backdrop-filter:none!important;font-size:15px!important}
+#thesis .l1cut{bottom:54px!important}
+/* 2 doors: no dead air above */
+#worlds .wq{padding-top:76px!important}
+/* 3 original click-in: names clear the close button */
+.ogw .with{padding-right:52px}
+/* 4 ode: photos same height, headshot fills its card */
+#ode .odg{grid-auto-rows:1fr;align-items:stretch}
+#ode .od1,#ode .od2{aspect-ratio:3/4!important;height:auto!important}
+#ode .od2 img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 100%!important;position:absolute;inset:0}
+#ode .od1,#ode .od2{position:relative;overflow:hidden}
+#ode .odm{margin-bottom:0}
+/* 5 work with carley + club card: tighter rhythm */
+#wwcs{padding-top:24px!important}
+#wwcs .behind,#practices{padding-top:20px!important}
+.wclub{padding-top:28px!important;padding-bottom:28px!important}
+.wclub .orft{padding:26px 22px 22px!important}
+.wclub .wgo{margin-top:18px!important}
+
+#ode .od1 img{position:absolute!important;left:50%!important;bottom:0!important;width:165%!important;height:auto!important;transform:translateX(-50%);top:auto!important;max-width:none!important}
+#ode .od1{overflow:hidden!important;contain:paint;min-width:0}#ode .odg>*{min-width:0}
+#ode .od1,#ode .od2{grid-row:auto!important;width:100%!important;max-width:100%!important}
+
+.fz .fzjab{order:-1;position:relative;z-index:2;margin-top:34px!important}
+.fz .fzstrap{position:absolute!important;left:50%;margin:0 0 0 -23px!important;top:-90px;z-index:1;background:#3a3940!important;animation:none!important}
+.fz .fzstrap span{color:var(--hot)!important}
+.fz .fzrig{margin-top:44px;position:relative;z-index:3}
+.fz .fzzav2{order:5}
+.fz .fzok{position:absolute!important;top:-46px;right:0;margin:0!important}
+
+@media(min-width:900px){#ode .od1,#ode .od2{aspect-ratio:4/3!important}#ode .od1 img{width:68%!important}}
+</style>
+<script>
+(function(){var W=document.getElementById("wrp");if(!W)return;function fit(){var st=document.querySelector(".fz .fzstrap"),r=document.querySelector(".fz .fzrig");if(st&&r&&W.classList.contains("b2"))st.style.setProperty("height",(r.offsetTop+92)+"px","important")}
+ new MutationObserver(function(){setTimeout(fit,30);setTimeout(fit,400)}).observe(W,{attributes:true,attributeFilter:["class"]});addEventListener("resize",fit)})();
+</script>
 <style id="lcL">
 /* live-safe: no review toggles, no mock prices, no mock dates */
 .optg,#optb,#opp,.otg,.etg,.abx2{display:none!important}
