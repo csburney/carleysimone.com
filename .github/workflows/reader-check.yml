@@ -1,0 +1,31 @@
+name: reader-check
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['llms.txt','sitemap.xml']
+permissions:
+  contents: write
+jobs:
+  check:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: npm i --no-save playwright@1.47.2 && npx playwright install --with-deps chromium
+      - name: Regenerate reader text
+        run: |
+          node _tools/textdump.js index.html lines.json
+          python3 _tools/readers.py index.html lines.json .
+      - name: Stale text gate
+        run: |
+          node _tools/readercheck.js index.html
+          NEW=$(comm -13 <(sort _tools/reader_baseline.txt) <(sort reader_stale.txt) | wc -l)
+          if [ "$NEW" -gt 0 ]; then echo "::error::Stale text a plain reader would see:"; comm -13 <(sort _tools/reader_baseline.txt) <(sort reader_stale.txt); exit 1; fi
+      - name: Commit refreshed reader files
+        run: |
+          rm -f lines.json reader_stale.txt
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html llms.txt sitemap.xml
+          git diff --cached --quiet || (git commit -m "Refresh reader text [skip ci]" && git push)
